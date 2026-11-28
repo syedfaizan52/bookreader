@@ -1,0 +1,29 @@
+Effective Date: November 28, 2026
+App Name: Book Reader
+Package Name: com.hackerdevop.bookreader
+Contact Email: syedfaizan52@gmail.com
+1. Overview
+Book Reader respects your privacy. Book Reader is designed as an offline, on-device document and e-book reader. We do not require account registration, and we do not collect, transmit, sell, or share your personal information or the contents of your books and documents.
+2. Information We Do Not Collect
+Book Reader does not collect or transmit:
+Personal identifiers (name, email address, phone number, or account credentials)
+Your imported books, PDFs, documents, highlights, or reading history
+Location data, contacts, call logs, camera, or microphone data
+Advertising identifiers or behavioral tracking data
+3. How Your Files and Data Are Handled (On-Device Only)
+User-Selected Documents: Book Reader only accesses files (PDF, EPUB, DOCX, TXT, and Markdown) that you explicitly choose to open, import, or share into the app via Android’s system file picker or share menu. The app does not request broad device storage access.
+Local Storage: Copies of imported books, reading progress, highlights, reading statistics, and display/theme preferences are stored strictly locally on your device in the app’s private storage and local database.
+Android Backup: Standard Android Auto Backup may back up app preferences and local database files to your personal Google Drive account according to your device’s Android backup settings. You can manage or disable this in your Android system settings.
+4. On-Device Processing & Third-Party Services
+Text-to-Speech (TTS): Book Reader uses the built-in Android Text-to-Speech engine on your device to read text aloud. No document text is sent to our servers.
+On-Device Optical Character Recognition (Google ML Kit): For scanned PDF pages, Book Reader uses Google ML Kit Text Recognition locally on your device to extract text so it can be read aloud or viewed. Your page images and extracted text remain on your device and are not uploaded by Book Reader. Google ML Kit itself may collect basic, non-personal diagnostic metrics in accordance with Google’s ML Kit Terms of Service and Google Privacy Policy.
+Device Permissions: Book Reader requests only the VIBRATE permission for optional haptic feedback while turning pages, and queries the system TTS_SERVICE for local voice playback.
+5. Data Retention and Deletion
+All books, highlights, and reading records stay solely on your device under your control. You can delete individual books directly within the app at any time, or remove all data permanently by clearing the app’s storage in Android Settings or uninstalling Book Reader.
+6. Children’s Privacy
+Book Reader does not knowingly collect any personal information from anyone, including children under the age of 13 (or the minimum legal age in your jurisdiction).
+7. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time if new features are added. Any updates will be posted on this page with an updated effective date.
+8. Contact Us
+If you have any questions or concerns about this Privacy Policy, please contact:
+Email: syedfaizan52@gmail.com
